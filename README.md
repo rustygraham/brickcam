@@ -1,15 +1,14 @@
 # Brickcam
 
-A transparent Windows desktop LEGO-avatar and webcam utility built with Unreal Engine 5.8.2 (C++ and Blueprints). Designed to sit over ordinary desktop apps, recordings, and streams with selective interaction, stop-motion temporal pacing, and Live Link facial tracking.
+A transparent Windows desktop LEGO-avatar and webcam utility built with Unreal Engine 5.8.2. Designed to sit cleanly over ordinary desktop apps, recordings, and streams with selective click-through, stop-motion pacing, and Live Link facial tracking.
 
 ## Highlights
-- **Presentation modes:** Circle (Small, Medium, Large) with center-preserving scaling and wheel-tier stepping, plus a FreeStanding minifigure mode (~4.2 cm calibrated height) with separate placement persistence.
-- **Desktop overlay & input:** DX11 premultiplied alpha transparency, compositor-gated transitions, pass-through/selective hit-testing, and nonactivating setup/context menus.
-- **Facial tracking:** Packaged Live Link ownership (`GR_ARKIT`) supporting Webcam (MetaHuman local solving with heavy smoothing and neutral calibration) and iPhone (Live Link Face).
-- **Rendering & motion:** SMAA High, motion blur off, custom spatial area resolve, adaptive 48/24 FPS framing, 12-sample/sec stop-motion stepping, and authored Jump, HeadPop, and Heart actions.
+- **Presentation modes:** Circle (Small, Medium, Large) with center-preserving scaling and scroll-wheel resizing, plus a FreeStanding minifigure mode with independent placement memory.
+- **Desktop overlay & input:** Premultiplied alpha transparency (DX11), smooth geometry transitions, selective click-through, and non-activating menus.
+- **Facial tracking:** Supports both **Webcam** (local MetaHuman solving with smoothing and neutral-pose calibration) and **iPhone** (Live Link Face).
+- **Visuals & motion:** SMAA High with motion blur off, custom spatial area resolve, adaptive 48/24 FPS framing, 12 FPS stop-motion stepping, and built-in Jump, HeadPop, and Heart actions.
 
-## Downloads
-Grab the packaged `Brickcam_v1.0.zip` archive from the **Releases** tab (extract before running `Brickcam.exe`).
-
-## Status & Notes
-Built for Win64; details above reflect the `2026-09-24` project handoff and may lag behind newer builds.
+## Download & Run
+1. Download `Brickcam_v1.0.zip` from the **Releases** tab.
+2. Extract all files (keep `Brickcam.exe`, `Brickcam/`, and `Engine/` in the same folder).
+3. Run `Brickcam.exe`.
